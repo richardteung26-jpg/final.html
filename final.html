@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>台灣美食</title>
+<style>
+body{margin:0;text-align:center}
+header,footer{background:#f60;color:#fff;padding:10px}
+nav{background:#fa0}
+nav a{color:#fff;padding:5px;display:inline-block}
+.d{position:relative;display:inline-block}
+.d div{display:none;position:absolute;background:#fc0}
+.d:hover div{display:block}
+.c{width:80%;margin:10px auto;overflow:hidden}
+.s{display:flex;width:300%;animation:x 6s infinite}
+.s img{width:100%}
+@keyframes x{0%{transform:0}33%{transform:translateX(-100%)}66%{transform:translateX(-200%)}100%{transform:0}}
+</style>
+</head>
+
+<body>
+
+<header>美食網站</header>
+
+<nav>
+<a href="#a">關於</a>
+<div class="d">連結
+<div>
+<a href="#p">圖片
+</a>
+<a href="#f">菜名
+</a>
+</div>
+</div>
+</nav>
+
+<div class="c" id="p">
+<div class="s">
+<img src=https://tokyo-kitchen.icook.network/uploads/recipe/cover/249684/1e2332c94cc80a38.jpg>
+<img src="https://s3-ap-northeast-1.amazonaws.com/tw.com.carture/images/1200/160654970509.jpg">
+<img src="https://tokyo-kitchen.icook.network/uploads/recipe/cover/343060/c3ca7ea81315f49c.jpg">
+
+</div>
+</div>
+
+<section id="a">美食介紹</section>
+<section id="f">鹹酥雞 牛肉麵 臭豆腐</section>
+
+<footer>END</footer>
+
+</body>
+</html>
